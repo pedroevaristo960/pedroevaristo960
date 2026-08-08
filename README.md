@@ -6,6 +6,6 @@ I'm a **Java Backend Developer** focused on building scalable and maintainable a
 
 **Backend** <br> <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" />
 
-**Frontend & Mobile** <br> <img src="https://skillicons.dev/icons?i=react,nextjs,reactnative,tailwind" />
+**Frontend & Mobile** <br> <img src="https://skillicons.dev/icons?i=react,nextjs,nuxt,tailwind" />
 
 **Databases & Tools** <br> <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,docker,git,github,linux,figma" />

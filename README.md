@@ -8,4 +8,4 @@ I'm a **Java Backend Developer** focused on building scalable and maintainable a
 
 **Frontend & Mobile** <br> <img src="https://skillicons.dev/icons?i=react,nextjs,reactnative,tailwind" />
 
-**Databases & Tools** <br> <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,docker,git,github,linux" />
+**Databases & Tools** <br> <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,docker,git,github,linux,figma" />

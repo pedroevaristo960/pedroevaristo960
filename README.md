@@ -1,203 +1,176 @@
-&#x20;\<!--   GitHub Profile README   Repository: pedroevaristo960/pedroevaristo960 -->
 
-\<!-- ═══════════════════════ ANIMATED HEADER ═══════════════════════ -->
+<!--
+  GitHub Profile README
+  Repository: pedroevaristo960/pedroevaristo960
+-->
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://capsule-render.vercel.app/api?type=waving\&amp;color=0:0F172A,100:0E7490\&amp;height=230\&amp;section=header\&amp;text=PEDRO%20EVARISTO%20TCHANDJANGOMBE\&amp;fontSize=36\&amp;fontColor=E2E8F0\&amp;fontAlignY=38\&amp;desc=BACKEND%20ENGINEERING%20%7C%20JAVA%20%7C%20SPRING%20BOOT\&amp;descAlignY=58\&amp;descSize=15\&amp;animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&amp;color=0:0F172A,100:0E7490\&amp;height=230\&amp;section=header\&amp;text=PEDRO%20EVARISTO%20TCHANDJANGOMBE\&amp;fontSize=36\&amp;fontColor=E2E8F0\&amp;fontAlignY=38\&amp;desc=BACKEND%20ENGINEERING%20%7C%20JAVA%20%7C%20SPRING%20BOOT\&amp;descAlignY=58\&amp;descSize=15\&amp;animation=fadeIn)"
-&#x20;   width="100%"
-&#x20;   alt="Pedro Evaristo Tchandjangombe - Backend Engineering"
-&#x20; />
-\</p>
+<!-- ═══════════════════════ ANIMATED HEADER ═══════════════════════ -->
 
-\<!-- ═══════════════════════ TYPING ANIMATION ═══════════════════════ -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:0E7490&amp;height=230&amp;section=header&amp;text=PEDRO%20TCHANDJANGOMBE&amp;fontSize=38&amp;fontColor=E2E8F0&amp;fontAlignY=38&amp;desc=BACKEND%20ENGINEERING%20%7C%20JAVA%20%7C%20SPRING%20BOOT&amp;descAlignY=58&amp;descSize=15&amp;animation=fadeIn"
+    width="100%"
+    alt="Pedro Tchandjangombe — Backend Engineering"
+  />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20;   \<img
-&#x20;     src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&amp;weight=600\&amp;size=19\&amp;duration=2800\&amp;pause=1000\&amp;color=38BDF8\&amp;center=true\&amp;vCenter=true\&amp;width=850\&amp;height=55\&amp;lines=Java+Backend+Developer;Building+reliable+and+maintainable+systems;Java+%7C+Spring+Boot+%7C+C%23;Docker+%7C+Cloud+%7C+Networking+%7C+Electron](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&amp;weight=600\&amp;size=19\&amp;duration=2800\&amp;pause=1000\&amp;color=38BDF8\&amp;center=true\&amp;vCenter=true\&amp;width=850\&amp;height=55\&amp;lines=Java+Backend+Developer;Building+reliable+and+maintainable+systems;Java+%7C+Spring+Boot+%7C+C%23;Docker+%7C+Cloud+%7C+Networking+%7C+Electron)"
-&#x20;     alt="Animated introduction"
-&#x20;   />
-&#x20; \</a>
-\</p>
+<!-- ═══════════════════════ TYPING ANIMATION ═══════════════════════ -->
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/pedroevaristo960](https://github.com/pedroevaristo960)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-0D1B2A?style=for-the-badge\&amp;logo=github\&amp;logoColor=38BDF8](https://img.shields.io/badge/GitHub-Profile-0D1B2A?style=for-the-badge\&amp;logo=github\&amp;logoColor=38BDF8)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/pedro-tchandjangombe-224840384/](https://www.linkedin.com/in/pedro-tchandjangombe-224840384/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0D1B2A?style=for-the-badge\&amp;logo=linkedin\&amp;logoColor=38BDF8](https://img.shields.io/badge/LinkedIn-Connect-0D1B2A?style=for-the-badge\&amp;logo=linkedin\&amp;logoColor=38BDF8)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://pedrotchandjangombe.vercel.app](https://pedrotchandjangombe.vercel.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-0D1B2A?style=for-the-badge\&amp;logo=vercel\&amp;logoColor=38BDF8](https://img.shields.io/badge/Portfolio-Explore-0D1B2A?style=for-the-badge\&amp;logo=vercel\&amp;logoColor=38BDF8)" alt="Portfolio"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Java+Backend+Developer;Building+reliable+and+maintainable+systems;Java+%7C+Spring+Boot+%7C+C%23;Docker+%7C+Cloud+%7C+Networking+%7C+Electron"
+      alt="Animated introduction"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pedroevaristo960">
+    <img src="https://img.shields.io/badge/GitHub-Profile-0D1B2A?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/pedro-tchandjangombe-224840384/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1B2A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="https://pedrotchandjangombe.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-0D1B2A?style=for-the-badge&amp;logo=vercel&amp;logoColor=38BDF8" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
 ## `> whoami`
 
-```yaml
-name        : Pedro Evaristo Tchandjangombe
-alias       : pedroevaristo960
-role        : Software Developer
-location    : Luanda, Angola
-focus       : Backend Engineering
-specialty   : Java & Spring Boot
-interests   : Software Architecture · DevOps · Cloud · Networking
-exploring   : C# · Electron · Infrastructure
-```
+Pedro Evaristo Tchandjangombe is a software developer based in Luanda, Angola, focused on backend engineering with Java and Spring Boot.
 
-I'm a software developer focused on **Backend Engineering**, with a primary interest in Java and Spring Boot.
+I enjoy designing and building APIs, developing maintainable applications, and working with relational and NoSQL databases. I am also interested in the infrastructure behind reliable software — from Linux systems and containerization to cloud platforms and networking.
 
-I enjoy designing APIs, developing maintainable applications, working with databases, and understanding the infrastructure behind reliable software systems.
-
-My interests extend to software architecture, containerization, cloud technologies, networking, and desktop application development.
-
-I'm continuously expanding my technical knowledge, exploring new tools and improving the way I design and build software.
+Alongside backend development, I work with frontend technologies and desktop application development. I am currently expanding my experience with C# and Electron, while continuously improving my approach to software design and engineering.
 
 ---
 
 ## `> cat skills.json`
 
-\<div align="center">
+<div align="center">
 
-**Languages**
+Languages
 
-\<p align="center">
-&#x20; \<a href="[https://skillicons.dev](https://skillicons.dev)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=java,cs,js,ts,python\&amp;theme=dark\&amp;perline=8](https://skillicons.dev/icons?i=java,cs,js,ts,python\&amp;theme=dark\&amp;perline=8)" alt="Programming Languages"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,cs,js,ts,py&amp;theme=dark&amp;perline=8" alt="Java, C sharp, JavaScript, TypeScript and Python" />
+  </a>
+</p>
 
-\<br/>
+Frontend & Desktop
 
-**Frontend & Desktop**
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,nuxtjs,tailwind,electron&amp;theme=dark&amp;perline=8" alt="React, Next.js, Nuxt, Tailwind CSS and Electron" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://skillicons.dev](https://skillicons.dev)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=react,nextjs,nuxtjs,tailwind,electron\&amp;theme=dark\&amp;perline=8](https://skillicons.dev/icons?i=react,nextjs,nuxtjs,tailwind,electron\&amp;theme=dark\&amp;perline=8)" alt="Frontend and Desktop Technologies"/>
-&#x20; \</a>
-\</p>
+Backend & Databases
 
-\<br/>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=spring,nodejs,express,postgres,mysql,mongodb&amp;theme=dark&amp;perline=8" alt="Spring, Node.js, Express, PostgreSQL, MySQL and MongoDB" />
+  </a>
+</p>
 
-**Backend & Databases**
+Infrastructure & Networking
 
-\<p align="center">
-&#x20; \<a href="[https://skillicons.dev](https://skillicons.dev)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express,postgres,mysql,mongodb\&amp;theme=dark\&amp;perline=8](https://skillicons.dev/icons?i=spring,nodejs,express,postgres,mysql,mongodb\&amp;theme=dark\&amp;perline=8)" alt="Backend and Database Technologies"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,windows,nginx,cloudflare&amp;theme=dark&amp;perline=8" alt="Docker, Linux, Ubuntu, Windows, Nginx and Cloudflare" />
+  </a>
+</p>
 
-\<br/>
+Tools & Workflow
 
-**Infrastructure & Networking**
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=bash,powershell,git,github,githubactions,figma&amp;theme=dark&amp;perline=8" alt="Bash, PowerShell, Git, GitHub, GitHub Actions and Figma" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://skillicons.dev](https://skillicons.dev)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=docker,linux,ubuntu,windows,cloudflare,nginx\&amp;theme=dark\&amp;perline=8](https://skillicons.dev/icons?i=docker,linux,ubuntu,windows,cloudflare,nginx\&amp;theme=dark\&amp;perline=8)" alt="Infrastructure and Networking Technologies"/>
-&#x20; \</a>
-\</p>
-
-\<br/>
-
-**Tools & Workflow**
-
-\<p align="center">
-&#x20; \<a href="[https://skillicons.dev](https://skillicons.dev)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=bash,git,github,figma\&amp;theme=dark\&amp;perline=8](https://skillicons.dev/icons?i=bash,git,github,figma\&amp;theme=dark\&amp;perline=8)" alt="Development Tools"/>
-&#x20; \</a>
-\</p>
-
-\</div>
+</div>
 
 ---
 
 ## `> git log --stat`
 
-\<div align="center">
-
-\<img
-src="[https://github-stats-extended.vercel.app/api?username=pedroevaristo960\&amp;show_icons=true\&amp;rank_icon=github\&amp;theme=github_dark\&amp;hide_border=true\&amp;include_all_commits=true](https://github-stats-extended.vercel.app/api?username=pedroevaristo960\&amp;show_icons=true\&amp;rank_icon=github\&amp;theme=github_dark\&amp;hide_border=true\&amp;include_all_commits=true)"
-alt="GitHub Statistics"
-/>
-
-\<img
-src="[https://github-stats-extended.vercel.app/api/top-langs/?username=pedroevaristo960\&amp;layout=compact\&amp;theme=github_dark\&amp;hide_border=true\&amp;langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=pedroevaristo960\&amp;layout=compact\&amp;theme=github_dark\&amp;hide_border=true\&amp;langs_count=8)"
-alt="Most Used Programming Languages"
-/>
-
-\</div>
+<div align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=pedroevaristo960&amp;show_icons=true&amp;rank_icon=github&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true"
+    alt="GitHub statistics"
+  />
+  <br />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=pedroevaristo960&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8"
+    alt="Most used programming languages"
+  />
+</div>
 
 ---
 
 ## `> github-profile-score`
 
-\<div align="center">
-
-\<img
-src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedroevaristo960\&amp;theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedroevaristo960\&amp;theme=github_dark)"
-alt="GitHub Profile Summary"
-width="100%"
-/>
-
-\<br/>\<br/>
-
-\<img
-src="[https://streak-stats.demolab.com?user=pedroevaristo960\&amp;theme=github-dark-blue\&amp;hide_border=true\&amp;background=0d1117\&amp;ring=38bdf8\&amp;fire=38bdf8\&amp;currStreakLabel=38bdf8](https://streak-stats.demolab.com?user=pedroevaristo960\&amp;theme=github-dark-blue\&amp;hide_border=true\&amp;background=0d1117\&amp;ring=38bdf8\&amp;fire=38bdf8\&amp;currStreakLabel=38bdf8)"
-alt="GitHub Contribution Streak"
-/>
-
-\<br/>\<br/>
-
-\<img
-src="[https://komarev.com/ghpvc/?username=pedroevaristo960\&amp;style=for-the-badge\&amp;color=0D1B2A\&amp;label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=pedroevaristo960\&amp;style=for-the-badge\&amp;color=0D1B2A\&amp;label=PROFILE+VIEWS)"
-alt="Profile Views"
-/>
-
-\</div>
+<div align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedroevaristo960&amp;theme=github_dark"
+    alt="GitHub profile summary"
+    width="100%"
+  />
+  <br /><br />
+  <img
+    src="https://streak-stats.demolab.com?user=pedroevaristo960&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0d1117&amp;ring=38bdf8&amp;fire=38bdf8&amp;currStreakLabel=38bdf8"
+    alt="GitHub contribution streak"
+  />
+  <br /><br />
+  <img
+    src="https://komarev.com/ghpvc/?username=pedroevaristo960&amp;style=for-the-badge&amp;color=0D1B2A&amp;label=PROFILE+VIEWS"
+    alt="Profile views"
+  />
+</div>
 
 ---
 
 ## `> contribution.activity`
 
-\<p align="center">
-&#x20; \<picture>
-&#x20;   \<source
-&#x20;     media="(prefers-color-scheme: dark)"
-&#x20;     srcset="[https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake-dark.svg)"
-&#x20;   />
-&#x20;   \<source
-&#x20;     media="(prefers-color-scheme: light)"
-&#x20;     srcset="[https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg)"
-&#x20;   />
-&#x20;   \<img
-&#x20;     src="[https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg)"
-&#x20;     alt="GitHub Contribution Snake Animation"
-&#x20;     width="100%"
-&#x20;   />
-&#x20; \</picture>
-\</p>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg"
+      alt="GitHub contribution snake animation"
+      width="100%"
+    />
+  </picture>
+</p>
 
----
+<div align="center">
 
-\<div align="center">
+Building with purpose.
 
-> *Building with purpose.*
->
-> *Engineering with precision.*
->
-> *Learning continuously.*
+Engineering with precision.
 
-\</div>
+Learning continuously.
 
-\<!-- ═══════════════════════ ANIMATED FOOTER ═══════════════════════ -->
+</div>
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://capsule-render.vercel.app/api?type=waving\&amp;color=0:0E7490,100:0F172A\&amp;height=110\&amp;section=footer](https://capsule-render.vercel.app/api?type=waving\&amp;color=0:0E7490,100:0F172A\&amp;height=110\&amp;section=footer)"
-&#x20;   width="100%"
-&#x20;   alt="Animated Profile Footer"
-&#x20; />
-\</p>
+<!-- ═══════════════════════ ANIMATED FOOTER ═══════════════════════ -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0E7490,100:0F172A&amp;height=110&amp;section=footer"
+    width="100%"
+    alt="Animated profile footer"
+  />
+</p>

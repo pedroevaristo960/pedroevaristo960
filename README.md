@@ -113,48 +113,6 @@ Tools & Workflow
 
 ---
 
-## `> github-profile-score`
-
-<div align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedroevaristo960&amp;theme=github_dark"
-    alt="GitHub profile summary"
-    width="100%"
-  />
-  <br /><br />
-  <img
-    src="https://streak-stats.demolab.com?user=pedroevaristo960&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0d1117&amp;ring=38bdf8&amp;fire=38bdf8&amp;currStreakLabel=38bdf8"
-    alt="GitHub contribution streak"
-  />
-  <br /><br />
-  <img
-    src="https://komarev.com/ghpvc/?username=pedroevaristo960&amp;style=for-the-badge&amp;color=0D1B2A&amp;label=PROFILE+VIEWS"
-    alt="Profile views"
-  />
-</div>
-
----
-
-## `> contribution.activity`
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/pedroevaristo960/pedroevaristo960/output/github-contribution-grid-snake.svg"
-      alt="GitHub contribution snake animation"
-      width="100%"
-    />
-  </picture>
-</p>
-
 <div align="center">
 
 Building with purpose.

@@ -97,22 +97,6 @@ Tools & Workflow
 
 ---
 
-## `> git log --stat`
-
-<div align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=pedroevaristo960&amp;show_icons=true&amp;rank_icon=github&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true"
-    alt="GitHub statistics"
-  />
-  <br />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=pedroevaristo960&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8"
-    alt="Most used programming languages"
-  />
-</div>
-
----
-
 <div align="center">
 
 Building with purpose.

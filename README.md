@@ -7,7 +7,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=wave&amp;color=0:0F172A,100:0E7490&amp;height=230&amp;section=header&amp;text=PEDRO%20TCHANDJANGOMBE&amp;fontSize=38&amp;fontColor=E2E8F0&amp;fontAlignY=38&amp;desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20%7C%20WEB%20%7C%20MOBILE&amp;descAlignY=58&amp;descSize=15&amp;animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=wave&amp;color=0:0F172A,100:0E7490&amp;height=130&amp;section=header&amp;text=PEDRO%20TCHANDJANGOMBE&amp;fontSize=38&amp;fontColor=E2E8F0&amp;fontAlignY=38&amp;desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20%7C%20WEB%20%7C%20MOBILE&amp;descAlignY=58&amp;descSize=15&amp;animation=fadeIn"
     width="100%"
     alt="Pedro Tchandjangombe — Software Developer"
   />

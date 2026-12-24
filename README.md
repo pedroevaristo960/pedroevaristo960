@@ -1,4 +1,3 @@
-
 <!--
   GitHub Profile README
   Repository: pedroevaristo960/pedroevaristo960
@@ -8,9 +7,9 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:0E7490&amp;height=230&amp;section=header&amp;text=PEDRO%20TCHANDJANGOMBE&amp;fontSize=38&amp;fontColor=E2E8F0&amp;fontAlignY=38&amp;desc=BACKEND%20ENGINEERING%20%7C%20JAVA%20%7C%20SPRING%20BOOT&amp;descAlignY=58&amp;descSize=15&amp;animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:0E7490&amp;height=230&amp;section=header&amp;text=PEDRO%20TCHANDJANGOMBE&amp;fontSize=38&amp;fontColor=E2E8F0&amp;fontAlignY=38&amp;desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%2C%20WEB%20%26%20MOBILE%20DEVELOPMENT&amp;descAlignY=58&amp;descSize=15&amp;animation=fadeIn"
     width="100%"
-    alt="Pedro Tchandjangombe — Backend Engineering"
+    alt="Pedro Tchandjangombe — Software Developer"
   />
 </p>
 
@@ -19,7 +18,7 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Java+Backend+Developer;Building+reliable+and+maintainable+systems;Java+%7C+Spring+Boot+%7C+C%23;Docker+%7C+Cloud+%7C+Networking+%7C+Electron"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Software+Developer;Backend%2C+Web+%26+Mobile+Development;Java+%7C+Spring+Boot+%7C+C%23;Building+scalable+and+maintainable+applications;Docker+%7C+Linux+%7C+Networking+%7C+Cloud"
       alt="Animated introduction"
     />
   </a>
@@ -41,11 +40,13 @@
 
 ## `> whoami`
 
-Pedro Evaristo Tchandjangombe is a software developer based in Luanda, Angola, focused on backend engineering with Java and Spring Boot.
+Pedro Evaristo Tchandjangombe is a Software Developer based in Luanda, Angola, focused on backend engineering and application development across web and mobile platforms.
 
-I enjoy designing and building APIs, developing maintainable applications, and working with relational and NoSQL databases. I am also interested in the infrastructure behind reliable software — from Linux systems and containerization to cloud platforms and networking.
+I work with Java and Spring Boot, developing APIs, business logic, and maintainable software architectures. My experience also extends to frontend development, desktop applications, and relational and NoSQL databases.
 
-Alongside backend development, I work with frontend technologies and desktop application development. I am currently expanding my experience with C# and Electron, while continuously improving my approach to software design and engineering.
+Beyond application development, I have an interest in IT infrastructure, Linux systems, containerization, cloud technologies, and computer networking.
+
+I continuously explore new technologies and engineering practices to build reliable, scalable, and well-structured software.
 
 ---
 
@@ -53,7 +54,7 @@ Alongside backend development, I work with frontend technologies and desktop app
 
 <div align="center">
 
-Languages
+### Languages
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -61,7 +62,7 @@ Languages
   </a>
 </p>
 
-Frontend & Desktop
+### Frontend & Desktop
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -69,7 +70,7 @@ Frontend & Desktop
   </a>
 </p>
 
-Backend & Databases
+### Backend & Databases
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -77,7 +78,7 @@ Backend & Databases
   </a>
 </p>
 
-Infrastructure & Networking
+### Infrastructure & Networking
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -85,7 +86,7 @@ Infrastructure & Networking
   </a>
 </p>
 
-Tools & Workflow
+### Tools & Workflow
 
 <p align="center">
   <a href="https://skillicons.dev">
